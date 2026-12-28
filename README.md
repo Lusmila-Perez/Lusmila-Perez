@@ -42,16 +42,6 @@ Dashboard interativo para o monitoramento da operação comercial: evolução hi
 
 🔗 [Ver repositório do projeto](https://github.com/Lusmila-Perez/Centro-Controle-Vendas-360-Retail)
 
-#### 🐍 [Práticas Python CLI](https://github.com/Lusmila-Perez/praticas-python-cli)
-
-*Exercícios práticos de linha de comando em Python (sem dependências externas).*
-
-Coleção modular de scripts CLI para reforçar fundamentos de programação, validação de entradas, leitura de arquivos em UTF-8, tratamento de erros e boas práticas (PEP 8), com documentação bilíngue (`01_adivinar_numero` e `02_contador_palabras`).
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![CLI](https://img.shields.io/badge/CLI-24292F?style=flat-square&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-🔗 [Ver repositório do projeto](https://github.com/Lusmila-Perez/praticas-python-cli)
-
 #### 🔜 Próximos projetos
 
 - 🗄️ **Dashboard avançado:** modelagem dimensional (Star Schema) e consultas analíticas
@@ -102,17 +92,6 @@ Dashboard interactivo para el monitoreo de la operación comercial: evolución h
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=microsoft&logoColor=black) ![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat-square&logo=microsoft&logoColor=white) ![ETL](https://img.shields.io/badge/ETL-005C84?style=flat-square) ![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 🔗 [Ver repositorio del proyecto](https://github.com/Lusmila-Perez/Centro-Controle-Vendas-360-Retail)
-
-#### 🐍 [Práticas Python CLI](https://github.com/Lusmila-Perez/praticas-python-cli)
-
-*Ejercicios prácticos de línea de comandos en Python (sin dependencias externas).*
-
-Colección modular de scripts CLI para afianzar fundamentos de programación, validación de entradas, lectura de archivos en UTF-8, manejo de errores y buenas prácticas (PEP 8), con documentación bilingüe (`01_adivinar_numero` y `02_contador_palabras`).
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![CLI](https://img.shields.io/badge/CLI-24292F?style=flat-square&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-🔗 [Ver repositorio del proyecto](https://github.com/Lusmila-Perez/praticas-python-cli)
-
 
 #### 🔜 Próximos proyectos
 
